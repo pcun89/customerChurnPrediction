@@ -24,3 +24,12 @@ import xgboost as xgb
 import shap
 import matplotlib.pyplot as plt
 from scipy.stats import randint, uniform
+
+# ---------------------
+# Constants
+# ---------------------
+RANDOM_STATE = 42
+OUTPUT_MODEL = "best_model.joblib"
+SHAP_PLOT = "shap_summary.png"
+SEARCH_ITER = 20  # randomized search iterations (small default)
+# ---------------------
